@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://apidocs.bitrix24.ru/rest_help/rest_sum/index.html",
+    "title": "Общее описание REST API Bitrix24",
+    "content": "REST API Bitrix24 позволяет внешним приложениям обращаться к данным портала по HTTPS и получать ответы в формате JSON. Для вызова метода нужны адрес портала, метод API и параметры запроса. Для новых интеграций проверьте версию REST и требуемые права доступа.",
+    "source": "bitrix24-seed"
+  },
+  {
+    "url": "https://apidocs.bitrix24.ru/rest_help/rest_sum/authorization.html",
+    "title": "Авторизация и webhook",
+    "content": "Вызовы REST API можно выполнять через входящий webhook или OAuth-приложение. Входящий webhook содержит секретный путь и набор разрешённых прав. Секрет нельзя публиковать в клиентском коде и логах. Для пользовательских приложений используйте OAuth и запрашивайте только необходимые scope.",
+    "source": "bitrix24-seed"
+  },
+  {
+    "url": "https://apidocs.bitrix24.ru/api-reference/crm/leads/crm-lead-add.html",
+    "title": "crm.lead.add",
+    "content": "Метод crm.lead.add создаёт лид в CRM. Передайте объект fields с полями лида, например TITLE, NAME, LAST_NAME, PHONE и EMAIL. Ответ метода содержит идентификатор созданного лида. Проверьте права crm и обязательные поля в документации конкретного портала.",
+    "source": "bitrix24-seed"
+  },
+  {
+    "url": "https://apidocs.bitrix24.ru/api-reference/tasks/task-item/task-item-add.html",
+    "title": "tasks.task.add",
+    "content": "Методы задач принимают объект fields с названием задачи, описанием, ответственным и постановщиком. Перед массовым созданием задач учитывайте лимиты REST API и используйте batch, если сценарий это допускает.",
+    "source": "bitrix24-seed"
+  },
+  {
+    "url": "https://apidocs.bitrix24.ru/rest_help/rest_sum/batch.html",
+    "title": "Batch-запросы",
+    "content": "Batch позволяет объединить несколько REST-вызовов в один запрос и снизить количество сетевых обращений. Учитывайте лимиты, порядок зависимых команд и обработку ошибок отдельных операций внутри batch.",
+    "source": "bitrix24-seed"
+  },
+  {
+    "url": "https://apidocs.bitrix24.ru/rest_help/rest_sum/limits.html",
+    "title": "Лимиты REST API",
+    "content": "У Bitrix24 есть ограничения на частоту и ресурсоёмкость REST-вызовов. Для списков используйте пагинацию, для массовых операций batch, а при временной ошибке применяйте повтор с backoff. Не делайте бесконечные повторы.",
+    "source": "bitrix24-seed"
+  }
+]

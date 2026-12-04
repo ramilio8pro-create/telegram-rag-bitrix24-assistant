@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.egg-info/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+data/*.sqlite3
+data/*.sqlite3-*
+*.log
+*.mp4
+*.webm
+*.gif
