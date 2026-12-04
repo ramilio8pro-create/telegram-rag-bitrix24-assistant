@@ -9,7 +9,7 @@ Telegram RAG-бот на базе Yandex Assistant/YandexGPT для ответо
 | Требование | Реализация | Проверка |
 |---|---|---|
 | Публичный GitHub/GitLab репозиторий | Проект опубликован: https://github.com/ramilio8pro-create/telegram-rag-bitrix24-assistant. Репозиторий содержит исходный код, `requirements.txt`, `.env.example`, README и тесты. | Открыть ссылку и запустить команды из README. |
-| Видео-демонстрация | Видео опубликовано в GitHub Release: https://github.com/ramilio8pro-create/telegram-rag-bitrix24-assistant/releases/download/v0.2.0/bitrix24-rag-demo.mp4. Сценарий демонстрации описан в `docs/demo_script.md`. | Показать запуск, вопрос, follow-up, ссылки, `/stats` и admin `/sync`. |
+| Видео-демонстрация | Видео опубликовано в GitHub Release: https://github.com/ramilio8pro-create/telegram-rag-bitrix24-assistant/releases/download/v0.2.1/bitrix24-rag-demo.mp4. Сценарий демонстрации описан в `docs/demo_script.md`. | Показать запуск, вопрос, follow-up, ссылки, `/stats` и admin `/sync`. |
 | Гибридный поиск | `search.py`: BM25 по леммам и синонимам, cosine similarity по embeddings, объединение ранжирований через RRF. | `tests/test_assistant.py` проверяет релевантный follow-up поиск. |
 | PostgreSQL + SQLAlchemy | `database.py`: SQLAlchemy 2 models и repository. Рабочий `DATABASE_URL` по умолчанию использует PostgreSQL + psycopg. | `DATABASE_URL` задается в `.env`; таблицы создаются автоматически. |
 | Секреты через `.env` и `load_env()` | `config.py` содержит явную функцию `load_env()`, все токены и URL подключения читаются из окружения. | В архиве есть только `.env.example` без секретов. |
