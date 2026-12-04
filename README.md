@@ -4,9 +4,9 @@ Telegram-бот на Python для ответов разработчикам п�
 
 ## Репозиторий
 
-Публичный репозиторий проекта: `<GITHUB_REPOSITORY_URL>`.
+Публичный репозиторий проекта: https://github.com/ramilio8pro-create/telegram-rag-bitrix24-assistant
 
-Видео-демонстрация: `docs/demo.mp4` или ссылка на видео в разделе Releases/описании репозитория.
+Видео-демонстрация: https://github.com/ramilio8pro-create/telegram-rag-bitrix24-assistant/releases/download/v0.2.0/bitrix24-rag-demo.mp4
 
 ## Возможности
 

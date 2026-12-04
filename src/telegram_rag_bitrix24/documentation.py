@@ -6,7 +6,7 @@ import re
 from collections import deque
 from html.parser import HTMLParser
 from urllib.error import HTTPError, URLError
-from urllib.parse import urldefrag, urljoin, urlparse
+from urllib.parse import urldefrag, urljoin, urlparse, urlunparse
 from urllib.request import Request, urlopen
 
 from .models import KnowledgeDocument, utc_now
@@ -67,7 +67,12 @@ class DocumentationCrawler:
     @staticmethod
     def _normalize(url: str) -> str:
         clean, _ = urldefrag(url)
-        return clean.rstrip("/") + "/"
+        parsed = urlparse(clean)
+        path = parsed.path or "/"
+        last_segment = path.rsplit("/", 1)[-1]
+        if not path.endswith("/") and "." not in last_segment:
+            path += "/"
+        return urlunparse(parsed._replace(path=path))
 
     def _allowed(self, url: str) -> bool:
         parsed = urlparse(url)
