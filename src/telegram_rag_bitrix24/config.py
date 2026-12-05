@@ -31,6 +31,7 @@ class Settings:
     admin_telegram_ids: frozenset[int]
     embedding_model: str
     log_level: str
+    telegram_api_base_url: str | None = None
 
     @property
     def yandex_enabled(self) -> bool:
@@ -57,6 +58,7 @@ def load_settings(root: Path | None = None) -> Settings:
     )
     return Settings(
         telegram_bot_token=os.getenv("TELEGRAM_BOT_TOKEN") or None,
+        telegram_api_base_url=os.getenv("TELEGRAM_API_BASE_URL") or None,
         yandex_api_key=os.getenv("YANDEX_API_KEY") or None,
         yandex_folder_id=os.getenv("YANDEX_FOLDER_ID") or None,
         yandex_model_uri=os.getenv("YANDEX_MODEL_URI") or None,

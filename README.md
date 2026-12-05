@@ -59,6 +59,7 @@ pip install -e ".[dev]"
 | Поле | Обязательность | Назначение | Пример |
 |---|---|---|---|
 | `TELEGRAM_BOT_TOKEN` | для Telegram | Токен бота из BotFather | `123456:AA...` |
+| `TELEGRAM_API_BASE_URL` | обход сетевых ограничений Telegram Bot API | URL прокси Worker без `/bot`, например `https://telegram-bot-proxy.hajsnejndnd.workers.dev` | пусто |
 | `YANDEX_API_KEY` | для YandexGPT/голоса | API-ключ Yandex Cloud | `AQVN...` |
 | `YANDEX_FOLDER_ID` | для YandexGPT | Идентификатор каталога Yandex Cloud | `b1g...` |
 | `YANDEX_MODEL_URI` | нет | URI модели; по умолчанию YandexGPT latest | `gpt://b1g.../yandexgpt/latest` |

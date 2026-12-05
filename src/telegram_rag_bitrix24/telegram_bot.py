@@ -16,7 +16,7 @@ def is_admin(telegram_id: int, admin_telegram_ids: frozenset[int]) -> bool:
     return telegram_id in admin_telegram_ids
 
 
-def build_application(service: AssistantService, token: str):
+def build_application(service: AssistantService, token: str, api_base_url: str | None = None):
     try:
         from telegram import Update
         from telegram.ext import (
@@ -98,7 +98,11 @@ def build_application(service: AssistantService, token: str):
         if user:
             service.register_user(User(user.id, user.username, user.first_name))
 
-    application = Application.builder().token(token).build()
+    builder = Application.builder().token(token)
+    if api_base_url:
+        base_url = api_base_url.rstrip("/")
+        builder = builder.base_url(f"{base_url}/bot").base_file_url(f"{base_url}/file/bot")
+    application = builder.build()
     application.add_handler(CommandHandler("start", start))
     application.add_handler(CommandHandler("help", help_command))
     application.add_handler(CommandHandler("sync", sync))

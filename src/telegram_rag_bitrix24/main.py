@@ -29,7 +29,7 @@ def main() -> None:
             raise SystemExit("TELEGRAM_BOT_TOKEN is not configured")
         from .telegram_bot import build_application
 
-        application = build_application(service, settings.telegram_bot_token)
+        application = build_application(service, settings.telegram_bot_token, settings.telegram_api_base_url)
         application.run_polling()
 
 
