@@ -6,7 +6,7 @@ Telegram-бот на Python для ответов разработчикам п�
 
 Публичный репозиторий проекта: https://github.com/ramilio8pro-create/telegram-rag-bitrix24-assistant
 
-Видео-демонстрация: https://github.com/ramilio8pro-create/telegram-rag-bitrix24-assistant/releases/download/v0.2.1/bitrix24-rag-demo.mp4
+Видео-демонстрация предоставляется отдельно.
 
 ## Возможности
 
@@ -144,7 +144,7 @@ src/telegram_rag_bitrix24/
   main.py            # CLI
 data/knowledge.json  # стартовая база знаний
 tests/               # автоматические проверки
-docs/                # материалы демонстрации
+docs/                # документация проекта и сценарий демонстрации
 ```
 
 ## Тестирование
